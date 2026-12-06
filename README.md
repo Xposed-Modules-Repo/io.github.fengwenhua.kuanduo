@@ -2,6 +2,36 @@
 
 为小米 18 Fold 上的酷安调整折叠屏布局。竖屏采用玻璃底栏，横屏导航位于右侧。图文支持可调宽度的左右分栏，视频使用同步显示的玻璃控制栏。适配页面使用时间和状态圆环，支持系统面板手势和对齐校准。
 
+## 效果预览
+
+以下为小米 18 Fold 真机实拍。点击截图可查看大图。
+
+### 首页与悬浮导航
+
+竖屏从底部切换首页、数码、发现和我的，横屏把导航移到右侧。沿导航拖动时，玻璃选中区域会跟随手指。
+
+| 方向 | 外屏 | 内屏 |
+| --- | --- | --- |
+| 竖屏 | <a href="docs/previews/home-cover-portrait.webp"><img src="docs/previews/home-cover-portrait.webp" width="240" alt="外屏竖屏首页，悬浮玻璃导航位于底部"></a> | <a href="docs/previews/home-inner-portrait.webp"><img src="docs/previews/home-inner-portrait.webp" width="240" alt="内屏竖屏首页，顶栏保留搜索框，底部为悬浮导航"></a> |
+| 横屏 | <a href="docs/previews/home-cover-landscape.webp"><img src="docs/previews/home-cover-landscape.webp" width="400" alt="外屏横屏首页，悬浮导航位于右侧"></a> | <a href="docs/previews/home-inner-landscape.webp"><img src="docs/previews/home-inner-landscape.webp" width="400" alt="内屏横屏首页，宽幅信息流与右侧悬浮导航"></a> |
+
+### 图文详情
+
+横屏左侧看图，右侧看正文和评论，可以拖动中间的分隔线调整宽度。竖屏在底部操作栏点赞、收藏、查看评论和分享。
+
+| 方向 | 外屏 | 内屏 |
+| --- | --- | --- |
+| 竖屏 | <a href="docs/previews/post-cover-portrait.webp"><img src="docs/previews/post-cover-portrait.webp" width="240" alt="外屏竖屏图文，图片下方为悬浮互动栏"></a> | <a href="docs/previews/post-inner-portrait.webp"><img src="docs/previews/post-inner-portrait.webp" width="240" alt="内屏竖屏图文，底部提供点赞、收藏、评论和分享"></a> |
+| 横屏 | <a href="docs/previews/post-cover-landscape.webp"><img src="docs/previews/post-cover-landscape.webp" width="400" alt="外屏横屏图文，左图右文，操作按钮在右侧"></a> | <a href="docs/previews/post-inner-landscape.webp"><img src="docs/previews/post-inner-landscape.webp" width="400" alt="内屏横屏图文，左侧图片，右侧正文和评论，中间可调整分栏"></a> |
+
+### 视频播放
+
+点按画面可呼出进度条与播放、互动控件，横屏把操作集中到右侧。
+
+| 外屏竖屏 | 内屏横屏 |
+| --- | --- |
+| <a href="docs/previews/video-cover-portrait.webp"><img src="docs/previews/video-cover-portrait.webp" width="240" alt="外屏竖屏视频，右侧显示点赞、收藏、评论与分享"></a> | <a href="docs/previews/video-inner-landscape.webp"><img src="docs/previews/video-inner-landscape.webp" width="400" alt="内屏横屏视频，右侧玻璃操作栏和底部播放进度条"></a> |
+
 ## 使用
 
 1. 从 Releases 下载 APK，核对 `SHA256SUMS` 后安装。
