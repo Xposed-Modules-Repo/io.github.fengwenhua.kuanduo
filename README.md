@@ -12,8 +12,8 @@
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
-| 竖屏 | <a href="docs/previews/home-cover-portrait.webp"><img src="docs/previews/home-cover-portrait.webp" width="240" alt="外屏竖屏首页，悬浮玻璃导航位于底部"></a> | <a href="docs/previews/home-inner-portrait.webp"><img src="docs/previews/home-inner-portrait.webp" width="240" alt="内屏竖屏首页，顶栏保留搜索框，底部为悬浮导航"></a> |
-| 横屏 | <a href="docs/previews/home-cover-landscape.webp"><img src="docs/previews/home-cover-landscape.webp" width="400" alt="外屏横屏首页，悬浮导航位于右侧"></a> | <a href="docs/previews/home-inner-landscape.webp"><img src="docs/previews/home-inner-landscape.webp" width="400" alt="内屏横屏首页，宽幅信息流与右侧悬浮导航"></a> |
+| 竖屏 | <a href="docs/previews/home-cover-portrait.png"><img src="docs/previews/home-cover-portrait.png" width="240" alt="外屏竖屏首页，悬浮玻璃导航位于底部"></a> | <a href="docs/previews/home-inner-portrait.png"><img src="docs/previews/home-inner-portrait.png" width="240" alt="内屏竖屏首页，顶栏保留搜索框，底部为悬浮导航"></a> |
+| 横屏 | <a href="docs/previews/home-cover-landscape.png"><img src="docs/previews/home-cover-landscape.png" width="400" alt="外屏横屏首页，悬浮导航位于右侧"></a> | <a href="docs/previews/home-inner-landscape.png"><img src="docs/previews/home-inner-landscape.png" width="400" alt="内屏横屏首页，宽幅信息流与右侧悬浮导航"></a> |
 
 ### 图文详情
 
@@ -21,8 +21,8 @@
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
-| 竖屏 | <a href="docs/previews/post-cover-portrait.webp"><img src="docs/previews/post-cover-portrait.webp" width="240" alt="外屏竖屏图文，图片下方为悬浮互动栏"></a> | <a href="docs/previews/post-inner-portrait.webp"><img src="docs/previews/post-inner-portrait.webp" width="240" alt="内屏竖屏图文，底部提供点赞、收藏、评论和分享"></a> |
-| 横屏 | <a href="docs/previews/post-cover-landscape.webp"><img src="docs/previews/post-cover-landscape.webp" width="400" alt="外屏横屏图文，左图右文，操作按钮在右侧"></a> | <a href="docs/previews/post-inner-landscape.webp"><img src="docs/previews/post-inner-landscape.webp" width="400" alt="内屏横屏图文，左侧图片，右侧正文和评论，中间可调整分栏"></a> |
+| 竖屏 | <a href="docs/previews/post-cover-portrait.png"><img src="docs/previews/post-cover-portrait.png" width="240" alt="外屏竖屏图文，图片下方为悬浮互动栏"></a> | <a href="docs/previews/post-inner-portrait.png"><img src="docs/previews/post-inner-portrait.png" width="240" alt="内屏竖屏图文，底部提供点赞、收藏、评论和分享"></a> |
+| 横屏 | <a href="docs/previews/post-cover-landscape.png"><img src="docs/previews/post-cover-landscape.png" width="400" alt="外屏横屏图文，左图右文，操作按钮在右侧"></a> | <a href="docs/previews/post-inner-landscape.png"><img src="docs/previews/post-inner-landscape.png" width="400" alt="内屏横屏图文，左侧图片，右侧正文和评论，中间可调整分栏"></a> |
 
 ### 视频播放
 
@@ -30,7 +30,7 @@
 
 | 外屏竖屏 | 内屏横屏 |
 | --- | --- |
-| <a href="docs/previews/video-cover-portrait.webp"><img src="docs/previews/video-cover-portrait.webp" width="240" alt="外屏竖屏视频，右侧显示点赞、收藏、评论与分享"></a> | <a href="docs/previews/video-inner-landscape.webp"><img src="docs/previews/video-inner-landscape.webp" width="400" alt="内屏横屏视频，右侧玻璃操作栏和底部播放进度条"></a> |
+| <a href="docs/previews/video-cover-portrait.png"><img src="docs/previews/video-cover-portrait.png" width="240" alt="外屏竖屏视频，右侧显示点赞、收藏、评论与分享"></a> | <a href="docs/previews/video-inner-landscape.png"><img src="docs/previews/video-inner-landscape.png" width="400" alt="内屏横屏视频，右侧玻璃操作栏和底部播放进度条"></a> |
 
 ## 使用
 
