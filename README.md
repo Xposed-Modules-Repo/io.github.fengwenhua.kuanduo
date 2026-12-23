@@ -38,12 +38,12 @@
 
 ## 版本发布说明
 
-**最新更新 · 0.1.183 · 2026-12-23（北京时间）**
+**最新更新 · 0.1.184 · 2026-12-23（北京时间）**
 
-- 改善首页、数码、发现、我的首次切换，冷入口采用先滑行动画后实际切页。
-- 保留已有玻璃、拖选及回弹效果，快速连续点击正确进入最后选择的标签。
+- 补全「关于 → 本作者的其他 Duo 模块」，可查看小红书、酷安、微博、虎扑和小黑盒的介绍并打开各自公开仓库。
+- 当前产品单独标记，避免重复条目。
 
-[下载 0.1.183 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.kuanduo/releases/tag/184-0.1.183)
+[下载 0.1.184 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.kuanduo/releases/tag/185-0.1.184)
 
 [查看完整版本更新记录](docs/CHANGELOG.md)
 
